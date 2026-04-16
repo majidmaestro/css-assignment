@@ -1,34 +1,26 @@
 h1 {
   color: red;
-}
-.centered {
+  font-family: Helvetica;
   text-align: center;
-}
-#line-height {
-  line-height: 3;
+  font-size: 28px;
+  line-height: 1.5;
+  font-weight: bold;
+  font-style: italic;
 }
 h2 {
   color: blue;
-}
-p1 {
-  color: green;
-}
-h1,
-h2 {
-  font-family: Arial, sans-serif;
-}
-h1 {
-  font-size: 44px;
-}
-h2 {
+  font-family: sans-serif;
+  text-align: center;
   font-size: 24px;
-}
-p2 {
-  color: black;
-}
-p {
+  line-height: 1.5;
+  font-weight: normal;
   font-style: italic;
 }
-body {
-  font-weight: bold;
+p {
+  color: green;
+  font-family: Arial, sans-serif;
+  text-align: left;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: normal;
 }
